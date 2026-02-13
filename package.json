@@ -1,0 +1,20 @@
+{
+  "name": "vampire",
+  "version": "1.0.0",
+  "description": "這是一個致敬《吸血鬼倖存者 (Vampire Survivors)》的 Roguelite 網頁遊戲專案。玩家需要在無盡的怪物潮中生存，透過自動攻擊、收集經驗、升級武器與技能來強化自己。",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "gh-pages -d dist"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "vite": "^7.3.1"
+  }
+}
